@@ -10,7 +10,9 @@
 
 ## 🎥 시연 영상 및 화면
 
-> 시연 영상 추가 예정
+[![시연 영상](https://img.youtube.com/vi/H05IDLOPDHU/hqdefault.jpg)](https://youtu.be/H05IDLOPDHU)
+
+▶ 시연 영상: https://youtu.be/H05IDLOPDHU
 
 | 화면 | 소개 |
 |------|------|
